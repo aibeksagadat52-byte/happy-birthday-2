@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>С Днём Рождения!</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+    .card {
+      text-align: center;
+      background: white;
+      padding: 40px;
+      border-radius: 20px;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    }
+    h1 {
+      color: #ff4e50;
+      font-size: 2.5em;
+    }
+    p {
+      font-size: 1.3em;
+      color: #333;
+    }
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 60px;
+      height: 80px;
+      background: red;
+      border-radius: 50%;
+      animation: float 8s infinite ease-in;
+    }
+    .balloon::before {
+      content: "";
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      width: 2px;
+      height: 50px;
+      background: #444;
+    }
+    @keyframes float {
+      0% { transform: translateY(0); opacity: 1; }
+      100% { transform: translateY(-120vh); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>🎉 С Днём Рождения! 🎂</h1>
+    <p>Желаю счастья, радости и исполнения мечт ✨</p>
+  </div>
+
+  <div class="balloon" style="left: 20%; background:#ff4e50;"></div>
+  <div class="balloon" style="left: 40%; background:#f9d423; animation-delay: 2s;"></div>
+  <div class="balloon" style="left: 60%; background:#24c6dc; animation-delay: 4s;"></div>
+  <div class="balloon" style="left: 80%; background:#ff6a00; animation-delay: 6s;"></div>
+</body>
+</html>
